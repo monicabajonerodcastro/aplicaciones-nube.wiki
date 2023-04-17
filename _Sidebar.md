@@ -8,6 +8,7 @@
 
 
 [home]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki#miembros-del-equipo
+[arquitectura]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura
 [postman]:https://www.postman.com/misw-4204-grupo18/workspace/cloudappspublic/documentation/26903879-398d4bfc-1469-4ccb-b9e2-e96a1c781737?entity=request-ec9d34d9-6cf9-487a-a4b2-9828bd77bc60
 [escenarios]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios
 [pcarga]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/EaffcJD3VltNlMw_vemU1rEBdAW1VAHN8NGUBQIpRRe-Mw?e=DY0poQ
