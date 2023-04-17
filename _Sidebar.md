@@ -4,6 +4,7 @@
 * [Documento de Arquitectura][arquitectura]
 * [Documento de Escenarios de Pruebas y Resultados][escenarios]
 * [Documentación Endpoints POSTMAN][postman]
+* [Video Ejecución Pruebas de Carga][pcarga]
 
 
 [home]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki#miembros-del-equipo
