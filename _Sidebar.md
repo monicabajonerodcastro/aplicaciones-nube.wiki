@@ -17,3 +17,4 @@
 [pcarga]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/EaffcJD3VltNlMw_vemU1rEBdAW1VAHN8NGUBQIpRRe-Mw?e=DY0poQ
 
 [arquitectura-nube]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura-Nube
+[escenarios-nube]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios-Nube
