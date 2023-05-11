@@ -26,4 +26,4 @@
 
 [arquitectura-escalamiento]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura-Escalamiento
 [escenarios-escalamiento]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios-Escalamiento
-[pcarga-escalamiento]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/ESGGJ5IwkDdAqDqAYZM9COIB2gRbXB-fvXir-GZegLa0zQ?e=efj5OQ
+[pcarga-escalamiento]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/Ear4l253EnVBi8pkyFYLRMABD8EQZFnFQeWqslIQe9xnjQ?e=zyX6aa
