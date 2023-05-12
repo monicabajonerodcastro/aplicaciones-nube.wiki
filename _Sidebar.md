@@ -13,6 +13,11 @@
 * [Documento de Arquitectura][arquitectura-escalamiento]
 * [Documento de Escenarios de Pruebas y Resultados][escenarios-escalamiento]
 * [Video Sustentación y ejecución pruebas de carga][pcarga-escalamiento]
+# Entorno Escalamiento Nube Pública & Pub/Sub
+* [Documento de Arquitectura][arquitectura-escalamiento-pub-sub]
+* [Documento de Escenarios de Pruebas y Resultados][escenarios-escalamiento-pub-sub]
+* [Video Sustentación y ejecución pruebas de carga][pcarga-escalamiento-pub-sub]
+
 
 [home]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki#miembros-del-equipo
 [arquitectura]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura
@@ -27,3 +32,7 @@
 [arquitectura-escalamiento]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura-Escalamiento
 [escenarios-escalamiento]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios-Escalamiento
 [pcarga-escalamiento]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/Ear4l253EnVBi8pkyFYLRMABD8EQZFnFQeWqslIQe9xnjQ?e=zyX6aa
+
+[arquitectura-escalamiento-pub-sub]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura-Escalamiento-Pub-Sub
+[escenarios-escalamiento-pub-sub]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios-Escalamiento-Pub-Sub
+[pcarga-escalamiento-pub-sub]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/Ear4l253EnVBi8pkyFYLRMABD8EQZFnFQeWqslIQe9xnjQ?e=zyX6aa
