@@ -1,2 +1,2 @@
 Dar clic en el siguiente enlace para descargar el documento
-[Escenario y Pruebas de Estrés API REST y Batch - Escalamiento.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/m_bajonero_uniandes_edu_co/EbgCcYJKC71FiYQfBks4bD4BGa94BR_4xQxZXNsf2VdULA?e=M8b88N)
+[Escenario y Pruebas de Estrés API REST y Batch - Escalamiento Pub-Sub.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/m_bajonero_uniandes_edu_co/EcVsGwtH_1tOosO3f0XYnC8BzKUnhzUkZMgfihtE9eIT4w?e=TOVPQo)
