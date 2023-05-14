@@ -35,4 +35,4 @@
 
 [arquitectura-escalamiento-pub-sub]: https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Documento-de-Arquitectura-Escalamiento-Pub-Sub
 [escenarios-escalamiento-pub-sub]:https://github.com/monicabajonerodcastro/aplicaciones-nube/wiki/Escenarios-Escalamiento-Pub-Sub
-[pcarga-escalamiento-pub-sub]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/ESvA1pQJj_NPnYCx9tO6cxYBWt94R_FAPWcd5ORO8pnKXw?e=aZpkL1
+[pcarga-escalamiento-pub-sub]:https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/EWK01mtnk_VKjFJbDiPCvK0BK8iGPGPeT_-tc1biHxoA0w?e=fcWF0k
